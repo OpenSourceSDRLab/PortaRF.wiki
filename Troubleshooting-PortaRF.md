@@ -18,13 +18,7 @@ When removing the sd-card, the HackRF does fully boot into the Mayhem firmware.
 
 Try a persistent memory reset (SETTINGS, P.Mem Mgmt, reset, reboot device) and check if SETTINGS/SD Card is not having "enable high speed IO enabled". This should fix the problem.
 
-## Does not boot with sd-card inserted.
-When turning on the HackRF with the sd-card inserted, it does not fully boot into the Mayhem firmware and is stuck on the following screen: ![HackRF Stuck on boot](https://i.imgur.com/X5ECGuX.jpeg) 
-When removing the sd-card, the HackRF does fully boot into the Mayhem firmware.
-
-Try a persistent memory reset (SETTINGS, P.Mem Mgmt, reset, reboot device) and check if SETTINGS/SD Card is not having "enable high speed IO enabled". This should fix the problem.
-
 ## AI MDK Extension Board not working after connecting to WIFI
-If the AI commands are not working after connecting the AI MDK Extension Board to the WIFI, it can be that your Router / AdGuard / PiHole is blocking the connection with the server. Make sure to whitelist "ota.hackpp.net". This is the server that the AI MDK Extension Board connects to.
+If the AI commands are not working after connecting the AI MDK Extension Board to the WIFI, it can be that your Router / AdGuard / PiHole is blocking the connection with the server. Make sure to whitelist "[ota.hackpp.net](ota.hackpp.net)". This is the server that the AI MDK Extension Board connects to.
 
 Also note when using the OpenSourceSDRLab version of the Mayhem firmware, the AI voice command supports two paramaters. When using the direct Mayhem firmware, the AI voice command only supports one single paramater. For example: open audio receiver is okay, but open audio receiver at 100 Mhz is not working. Because audio receiver and 100 Mhz are two parameters.
