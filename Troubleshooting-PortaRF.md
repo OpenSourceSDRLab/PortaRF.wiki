@@ -12,3 +12,8 @@ If the touchscreen of a new PortaRF does not work properly or does not work at a
 | 4. Without the front plate, you can see if there is any plastic from the screen saver left in the edges. Most likely at the top edges. | <a href="https://github.com/user-attachments/assets/8607c39f-910c-4a68-824b-0b2373cf3764" ><img src="https://github.com/user-attachments/assets/8607c39f-910c-4a68-824b-0b2373cf3764" alt="PortaRF_screen" width="300"/></a> |
 | 5. The assembling works the other way. Put the front plate on the back plate. Push from one edge around the sides. There is no force needed, it clicks very smooth. Attach the red joystick knob and antenna. |
 
+## Does not boot with sd-card inserted.
+When turning on the HackRF with the sd-card inserted, it does not fully boot into the Mayhem firmware and is stuck on the following screen: ![HackRF Stuck on boot](https://i.imgur.com/X5ECGuX.jpeg) 
+When removing the sd-card, the HackRF does fully boot into the Mayhem firmware.
+
+Try a persistent memory reset (SETTINGS, P.Mem Mgmt, reset, reboot device) and check if SETTINGS/SD Card is not having "enable high speed IO enabled". This should fix the problem.
